@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Image Gallery Hover</title>
+<style>
+.gallery
+{
+  display: flex;
+  gap: 10px;
+}
+
+.gallery img 
+{
+  width: 150px;
+  height: 100px;
+  opacity: 0.6; 
+  transition: opacity 0.3s ease;
+  cursor: pointer;
+}
+
+.gallery img:hover
+ {
+  opacity: 1; 
+}
+</style>
+</head>
+<body>
+<h2>Image Gallery Hover Effect</h2>
+<div class="gallery">
+  <img src="https://via.placeholder.com/150x100?text=1" alt="Image 1">
+  <img src="https://via.placeholder.com/150x100?text=2" alt="Image 2">
+  <img src="https://via.placeholder.com/150x100?text=3" alt="Image 3">
+  <img src="https://via.placeholder.com/150x100?text=4" alt="Image 4">
+</div>
+</body>
+</html>
